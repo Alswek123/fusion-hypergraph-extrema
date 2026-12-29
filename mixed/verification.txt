@@ -1,0 +1,17 @@
+decision comparisons 2465
+labels 5 templates 125 types up to relabelling 5 witnesses 2
+decision comparisons 2515
+labels 6 templates 561 types up to relabelling 5 witnesses 4
+decision comparisons 2583
+labels 7 templates 3493 types up to relabelling 5 witnesses 4
+decision comparisons 816
+labels 8 templates 27119 types up to relabelling 6 witnesses 4
+decision comparisons 952
+labels 9 templates 242343 types up to relabelling 6 witnesses 5
+classes 6 axis merged False partitions 203 pass 67
+classes 5 axis merged False partitions 52 pass 21
+classes 5 axis merged True partitions 52 pass 21
+q=4 R_count=2 contrasts=8 frequencies_each=256 signed_values=2048 PASS
+q=8 R_count=4 contrasts=96 frequencies_each=4096 signed_values=393216 PASS
+q=16 R_count=8 contrasts=896 frequencies_each=65536 signed_values=58720256 PASS
+TOTAL contrasts=1000 signed_values=59115520 SPECTRA_PASS

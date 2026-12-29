@@ -8,6 +8,8 @@
 
 **Which triples suffice?** The separate [classification paper](obstructions/paper.pdf) · [Markdown](obstructions/paper.md) · [decision program](obstructions/README.md) treats arbitrary prescribed families. It gives five forms of inclusion-maximal obstructions. For $d\ge6$, as few as $\lceil d/2\rceil$ suitably chosen triples suffice. It also recovers all simultaneous fusions in the connected twin-free case using the triples and at most one pair test. This is new work outside the earlier paper's review and Lean coverage.
 
+**Mixed tests.** The [mixed classification](mixed/paper.pdf) · [Markdown](mixed/paper.md) · [decision program and verification](mixed/README.md) gives the six maximal obstructions for combined pair and triple tests. The paper proves an exact test-count tradeoff and gives a construction on abelian groups of exponent four. These follow-up results are outside the scope of the earlier review and Lean work.
+
 ## Results
 
 For a scheme with $d$ nonidentity relations, $H_k$ consists of the sets of $k$ relations which can be merged while leaving the others separate. A scheme is amorphic when every partition works. Among non-amorphic schemes, three families control the largest sizes for $3\le k\le d-2$.
