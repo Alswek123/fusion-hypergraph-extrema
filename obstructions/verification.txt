@@ -1,0 +1,25 @@
+python -B decide.py 6 1,2,3 3,4,5 5,6,1
+YES, these triples force amorphicity.
+
+python -B decide.py 8 1,2,3 1,2,4 1,3,4 2,3,4 4,5,6 5,6,7 6,7,8
+NO, type D in order 1 2 3 4 5 6 7 8
+
+python -B families.py
+d 5 labelled maximal 75 tested 385 smallest size 4 labelled smallest 195
+d 6 labelled maximal 381 tested 1350 smallest size 3 labelled smallest 120
+d 7 labelled maximal 2548 tested 59535 smallest size 4 labelled smallest 9030
+d 8 labelled maximal 26951 tested 396606 smallest size 4 labelled smallest 5040
+CONTAINMENT_PASS 457876 families tested
+
+python -B schemes.py
+affine 18 points, triples 4 of 10
+affine 81 points, triples 8 of 56
+B 64 points, triples 4 of 10
+path 256 points, partitions 4140 pass 128
+core 0 reverse 0 points 128 triples 7 partitions 4140 pass 144
+core 0 reverse 1 points 128 triples 4 partitions 4140 pass 144
+core 2 reverse 0 points 192 triples 6 partitions 4140 pass 112
+core 2 reverse 1 points 192 triples 4 partitions 4140 pass 112
+core 3 reverse 0 points 288 triples 6 partitions 4140 pass 128
+core 3 reverse 1 points 288 triples 4 partitions 4140 pass 128
+DIRECT_PASS 28980 full partition tests

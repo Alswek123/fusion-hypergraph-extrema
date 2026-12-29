@@ -6,6 +6,8 @@
 
 **Follow-up.** The [rStation paper, version 1](https://rstation.ai/problems/math/papers/233/v1) leaves the next distinct size open when $d=2k-1$. The [addendum (PDF)](tie/second-size.pdf) gives a proof for that case. See also the [Markdown text](tie/second-size.md) and [finite checks](tie/README.md). The addendum has not undergone rStation review, independent human review or Lean verification.
 
+**Which triples suffice?** The separate [classification paper](obstructions/paper.pdf) · [Markdown](obstructions/paper.md) · [decision program](obstructions/README.md) treats arbitrary prescribed families. It gives five forms of inclusion-maximal obstructions. For $d\ge6$, as few as $\lceil d/2\rceil$ suitably chosen triples suffice. It also recovers all simultaneous fusions in the connected twin-free case using the triples and at most one pair test. This is new work outside the earlier paper's review and Lean coverage.
+
 ## Results
 
 For a scheme with $d$ nonidentity relations, $H_k$ consists of the sets of $k$ relations which can be merged while leaving the others separate. A scheme is amorphic when every partition works. Among non-amorphic schemes, three families control the largest sizes for $3\le k\le d-2$.
@@ -71,7 +73,7 @@ The source names retain their development revision numbers. Neither module deriv
 
 原稿与[补篇](tie/second-size.pdf)合起来，给出 $3\le k\le d-2$ 时的最大值、次大值和等号构型。补篇处理 $d=2k-1$ 时两种最大构型并列的情形。此时次大值由 C 达到，$k\ge4$ 时构型在重标号意义下唯一。补篇尚未经过 rStation 评审、独立人工审阅或 Lean 验证。例如 $d=9,k=6$ 时，最多有 42 种。排除最大构型后，次大值是 36，达到它的构型允许选中指定的一对，或同时避开这对和指定的第三个关系。
 
-第 8 节给出了第三类构型的显式构造。第 9 节给出了本原幂等元的对偶结论。本文回答原问题按边数取极值的版本。按包含关系极大的所有障碍仍待分类。
+第 8 节给出了第三类构型的显式构造。第 9 节给出了本原幂等元的对偶结论。本文回答原问题按边数取极值的版本。[后续独立稿](obstructions/paper.pdf)进一步给出按包含关系极大的五类障碍，并附[判定程序](obstructions/README.md)。当 $d\ge6$ 时，适当选择 $\lceil d/2\rceil$ 个三元组就足够，且不能更少。这份新稿尚未经过独立人工审阅或 Lean 验证。
 
 ## Research disclosure
 
