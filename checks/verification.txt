@@ -1,0 +1,50 @@
+$ python -B checks/seed.py
+seed joint spectrum and multiplicities
+(252, 252, 2016, 1575) 1
+(-4, -4, -32, 39) 1575
+(-20, 12, 32, -25) 1008
+(12, -20, 32, -25) 1008
+(28, 28, -32, -25) 504
+all 16777216 ordered pairs counted, all intersection numbers constant
+k = 2 size 4 [(1, 2), (4, 5), (4, 6), (5, 6)]
+k = 3 size 5 [(1, 2, 3), (1, 2, 4), (1, 2, 5), (1, 2, 6), (4, 5, 6)]
+k = 4 size 6 [(1, 2, 3, 4), (1, 2, 3, 5), (1, 2, 3, 6), (1, 2, 4, 5), (1, 2, 4, 6), (1, 2, 5, 6)]
+k = 5 size 4 [(1, 2, 3, 4, 5), (1, 2, 3, 4, 6), (1, 2, 3, 5, 6), (1, 2, 4, 5, 6)]
+k = 6 size 1 [(1, 2, 3, 4, 5, 6)]
+6 classes after splitting the two axes, 57/203 partitions verified
+SEED_PASS
+
+$ python -B checks/second.py
+parameter pairs 28310 deletion models 108
+SECOND_PASS
+
+$ python -B checks/examples.py
+Exceptional example on 64 vertices [(1, 2, 3), (1, 2, 4), (1, 2, 5), (3, 4, 5)]
+64 vertices, all partitions checked 52 fusions 20
+729 vertices, all partitions checked 203 fusions 67 level counts [7, 8, 7, 4, 1]
+Direct construction 5 vertices 98 counts for 2 through d-2 [6, 4]
+Direct construction 6 vertices 98 counts for 2 through d-2 [10, 10, 5]
+Direct construction 7 vertices 98 counts for 2 through d-2 [15, 20, 15, 6]
+Direct construction 8 vertices 98 counts for 2 through d-2 [21, 35, 35, 21, 7]
+Direct construction 9 vertices 98 counts for 2 through d-2 [28, 56, 70, 56, 28, 8]
+two-deletion gluing 6 3 15 global graphs, all pair patterns
+two-deletion gluing 8 4 28 global graphs, all pair patterns
+two-deletion gluing 10 5 45 global graphs, all pair patterns
+two-deletion gluing 12 6 66 global graphs, all pair patterns
+strict exterior upper bounds verified 7084
+CHECKS_COMPLETE
+
+$ python -B checks/lift.py
+seed SHA256 70706a9218d5ad0439785f7aa04600c7c5fba05091d8966fb45f62c08f8fb712
+seed independently reconstructed, checked both axes, direct matrix Fourier OK
+all 16777216 character sums compared for color 1 and all 65 slopes passed
+all 16777216 character sums compared for color 2 and all 65 slopes passed
+all 16777216 character sums compared for color 3 and all 65 slopes passed
+residual ordinary valency and multiplicity after 65 splits 6027840
+4 classes 6 fusing out of 15
+5 classes 17 fusing out of 52
+6 classes 57 fusing out of 203
+7 classes 218 fusing out of 877
+8 classes 929 fusing out of 4140
+9 classes 4343 fusing out of 21147
+FAMILY_AUDIT_PASS
