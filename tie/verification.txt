@@ -1,0 +1,17 @@
+$ python -B arithmetic.py
+d k N C gap 5 3 4 3 1
+d k N C gap 7 4 15 11 4
+d k N C gap 9 5 56 41 15
+d k N C gap 11 6 210 154 56
+d k N C gap 13 7 792 582 210
+IDENTITIES_TO_t400_AND_COMPONENTS_TO_t100_PASS
+MATCHING_AND_EQUALITY_PASS 33094 pairs
+
+$ python -B seven.py
+Counter({'intersecting': 29295, 'forced disjoint': 10500, 'common point': 9555, 'singleton supports': 9240})
+SEVEN_PASS
+
+$ python -B examples.py
+32-point path: direct, table and dual checks passed [(1, 2), (1, 5), (4, 5)]
+24-point star: direct, table and dual checks passed [(1, 5), (2, 5), (4, 5)]
+SMALL_SCHEMES_PASS
