@@ -1,0 +1,9 @@
+N 1 loss 1 block sizes [(2, 1)]
+N 4 loss 3 block sizes [(2, 1), (3, 1)]
+N 16 loss 10 block sizes [(2, 6), (5, 1)]
+N 64 loss 39 block sizes [(2, 24), (8, 1), (9, 1)]
+N 256 loss 154 block sizes [(2, 96), (8, 6), (17, 1)]
+N 1024 loss 615 block sizes [(2, 384), (8, 24), (32, 1), (33, 1)]
+N=16 eligible Omega sets 60 candidates 480 fusions 120
+single-merger complements 65536
+OMEGA_PASS

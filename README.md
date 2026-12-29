@@ -10,6 +10,8 @@
 
 **Mixed tests.** The [mixed classification](mixed/paper.pdf) · [Markdown](mixed/paper.md) · [decision program and verification](mixed/README.md) gives the six maximal obstructions for combined pair and triple tests. The paper proves an exact test-count tradeoff and gives a construction on abelian groups of exponent four. These follow-up results are outside the scope of the earlier review and Lean work.
 
+**Simultaneous fusions.** The [symplectic preprint](symplectic/paper.pdf) · [Markdown](symplectic/paper.md) · [examples and checks](symplectic/README.md) shows how much all single mergers can miss. For $N=4^r$, $r\ge2$, on $N+1$ labels, success on $4r+1$ specified partitions forces either amorphicity or exactly one prescribed family of fusions. This gives an inclusion-maximal non-amorphic family. See §9 for nine tests on seventeen labels. This paper has no independent human review or Lean verification.
+
 ## Results
 
 For a scheme with $d$ nonidentity relations, $H_k$ consists of the sets of $k$ relations which can be merged while leaving the others separate. A scheme is amorphic when every partition works. Among non-amorphic schemes, three families control the largest sizes for $3\le k\le d-2$.

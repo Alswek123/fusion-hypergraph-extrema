@@ -1,0 +1,12 @@
+full D, perfect matching representatives 135135
+full D, singleton/triple representatives 945945
+proper D candidates by size of D [(1, 1), (2, 45), (4, 6080), (8, 158430)]
+loss 0 affine 1
+loss 4 affine 30
+loss 6 affine 240
+loss 7 exceptional 180
+loss 8 affine 105
+loss 8 forward 180
+loss 8 reverse 180
+loss 8 triple 80
+PARTITION_PASS 996

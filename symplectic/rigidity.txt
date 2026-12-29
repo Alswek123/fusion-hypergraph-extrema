@@ -1,0 +1,7 @@
+r 2 classes 17 tests 9 sign patterns 2
+r 3 classes 65 tests 13 sign patterns 2
+r 4 classes 257 tests 17 sign patterns 2
+r 5 classes 1025 tests 21 sign patterns 2
+ordinary products 16 four signed parameter cases PASS
+ordinary products 64 four signed parameter cases PASS
+RIGIDITY_CHECKS_PASS
