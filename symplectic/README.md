@@ -10,7 +10,9 @@ For $N=4^r$ with $r\ge2$, we construct a primitive symmetric association scheme 
 
 **Rigidity.** For any symmetric scheme on the same labels, if all $4r+1$ prescribed partitions are fusions, then either every partition is a fusion or the entire family agrees exactly with the example. This proves maximality under inclusion among non-amorphic fusion families. After these successes, one pair test distinguishes the two possibilities. The theorem makes no such prediction when a prescribed test fails. The lower bound of $r$ independent directions concerns tests of the specified form only.
 
-**Thresholds.** Loss is the number of labels minus the number of blocks. The paper classifies all fusions through loss $N/2$. The minimum positive loss is $N/4$. The minimum when the extra label must be merged is $\lceil 3N/5\rceil$. Whether the smaller primitive order $9N^2$ is attainable remains open here.
+**Thresholds.** Loss is the number of labels minus the number of blocks. The paper classifies all fusions through loss $N/2$. The minimum positive loss is $N/4$. The minimum when the extra label must be merged is $\lceil 3N/5\rceil$.
+
+**[Order addendum](Order9.md).** If even one ordinary relation graph has a Cayley representation with a conjugation-invariant connection set, the minimum primitive order is exactly $16N^2$. Whether $9N^2$ is attainable in general remains open here.
 
 ## Reproduce the finite checks
 
